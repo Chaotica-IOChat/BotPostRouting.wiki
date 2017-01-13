@@ -3,8 +3,9 @@
 The router performs core internal and external logic. The router also handles parsing of HTTP_POST message.
 
     public int ID = 0;
-    public String TargetText;
     public async void Route(String _GET, ConversationRouteType routeType, bool wildcard_allowed = true, Func<Task<bool>> func = null)
+    public ConversationRouteType OverrideConversationRouteType // Override the search type
+    public PointInConversation PIC; // Parent Point in Conversation
 
 ### Example usage of Router.
 
