@@ -1,5 +1,4 @@
 # ConversationRoute
----
 
 The router performs core internal and external logic. The router also handles parsing of HTTP_POST message.
 
