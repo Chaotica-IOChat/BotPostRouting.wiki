@@ -8,3 +8,7 @@ With the basic AI, the bot can keep track of the point in conversation allowing 
         
     public ObservableCollection<ConversationRoute> Routes; // Routes
     public PointInConversation BadRouteConvoPoint; // BadRoute
+
+    internal void BindRoute(ConversationRoute route) // Bind Route
+    internal void BindRoutes(ConversationRoute[] route) // Bind Multiple Route
+    internal void UnbindRoute(ConversationRoute route) // Unbind Route
