@@ -1,6 +1,10 @@
 ### Creating a simple conversation
 
 In this tutorial, we will create a basic conversation. The conversation supports a greeting (Hi/Hello) as well as exchanges age information (asking the bot it's age) while keeping track of PointInConversation.
+
+Here is the end result:
+
+[!Screenshot](https://github.com/Chaotica-IOChat/BotPostRouting/blob/master/BotPostRouting/bot-route.gif)
  
 Creating a simple conversation with BotPostRouting can be easily achieved with just a few simple steps (as outlined below).
 
