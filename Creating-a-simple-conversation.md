@@ -4,7 +4,7 @@ In this tutorial, we will create a basic conversation. The conversation supports
 
 Here is the end result:
 
-[!Screenshot](https://raw.githubusercontent.com/Chaotica-IOChat/BotPostRouting/master/BotPostRouting/bot-route.gif)
+![Screenshot](https://raw.githubusercontent.com/Chaotica-IOChat/BotPostRouting/master/BotPostRouting/bot-route.gif)
  
 Creating a simple conversation with BotPostRouting can be easily achieved with just a few simple steps (as outlined below).
 
